@@ -62,7 +62,7 @@ jobs:
           version   = os.environ["VERSION"].lstrip("v")
           key_id    = os.environ["GPG_KEY_ID"]
           protocols = ["6.0"]
-          dist_name = "terraform-provider-aap"
+          dist_name = "terraform-provider-aap-tfbrew"
 
           def api(*parts):
               path = "/".join(urllib.parse.quote(p.strip("/"), safe="") for p in parts)
